@@ -1,0 +1,18 @@
+# Results and old settings of one Mac: they stay on that Mac
+/reports/
+/backups/
+
+# Secrets and personal settings
+.env
+.env.*
+*.pem
+*.key
+.claude/settings.local.json
+
+# macOS, editors, temporary files
+.DS_Store
+.vscode/
+.idea/
+*.log
+*.tmp
+*.swp

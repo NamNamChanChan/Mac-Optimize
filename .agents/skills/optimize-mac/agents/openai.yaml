@@ -1,0 +1,4 @@
+interface:
+  display_name: "Optimize Mac"
+  short_description: "Turn off macOS extras that cost CPU, memory and battery, safely"
+  default_prompt: "Optimize this Mac. Measure first, and ask before each change."
